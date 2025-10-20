@@ -95,6 +95,3 @@ python test_functions.py
 - Strict path checks keep reads/writes/exec within the working directory
 - Parent directories are created only inside the working directory
 - Only `.py` files under the working directory can be executed
-
-### License
-MIT (or your preferred license)
